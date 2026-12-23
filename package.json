@@ -1,0 +1,20 @@
+{
+  "name": "socu-apps-showcase",
+  "version": "1.0.0",
+  "description": "Public architecture notes and TypeScript reference modules for Southern Culture LLC commerce, voice AI, and local food-system software.",
+  "license": "MIT",
+  "type": "module",
+  "private": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
